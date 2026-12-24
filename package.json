@@ -10,7 +10,7 @@
   "bugs": {
     "url": "https://github.com/gruz0/price-tracker-web/issues"
   },
-  "homepage": "https://chartik.ru/",
+  "homepage": "https://alexkadyrov.com/case-studies/chartik-price-drop-alerts",
   "private": true,
   "scripts": {
     "dev": "next dev",
